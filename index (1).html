@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>श्री कम्प्यूटर्स एंड होरोस्कोप - ऑनलाइन बुकिंग फॉर्म</title>
+
+  <!-- WhatsApp & Social Media Link Preview (Open Graph Tags) -->
+  <meta property="og:title" content="श्री कम्प्यूटर्स एंड होरोस्कोप - ऑनलाइन बुकिंग फॉर्म" />
+  <meta property="og:description" content="भानू प्रकाश पुरोहित (पुत्र श्री भगवान दत्त पुरोहित), बीकानेर | समय: शाम 6:00 से 9:00 बजे तक ज्योतिष परामर्श बुक करें।" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://i.ibb.co/p6Q2JPmv/1797698586474.png" />
+  <meta property="og:image:secure_url" content="https://i.ibb.co/p6Q2JPmv/1797698586474.png" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:width" content="600" />
+  <meta property="og:image:height" content="600" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://i.ibb.co/p6Q2JPmv/1797698586474.png" />
+
+  <style>
+    :root {
+      --maroon: #7A1212;
+      --maroon-dark: #540A0A;
+      --saffron: #E65100;
+      --gold: #F59E0B;
+      --gold-light: #FEF3C7;
+      --cream: #FFFBF0;
+      --text: #2D1B14;
+      --muted: #6B4F43;
+      --whatsapp: #25D366;
+      --whatsapp-dark: #1DA851;
+      --border: #E8C99B;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', 'Noto Sans Devanagari', Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #FFF7E6 0%, #FDE6B8 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding: 16px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 600px;
+      background: var(--cream);
+      border-radius: 18px;
+      overflow: hidden;
+      box-shadow: 0 12px 32px rgba(122, 18, 18, 0.18);
+      border: 2px solid var(--gold);
+    }
+
+    .header {
+      background: linear-gradient(135deg, var(--maroon-dark) 0%, var(--maroon) 60%, #9E1B1B 100%);
+      color: #FFF;
+      text-align: center;
+      padding: 24px 18px 20px;
+      border-bottom: 4px solid var(--gold);
+    }
+
+    .header-logo {
+      width: 96px;
+      height: 96px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #FFD54F;
+      box-shadow: 0 4px 14px rgba(0, 0, 0, 0.35);
+      margin-bottom: 10px;
+      background: #4A0808;
+    }
+
+    .header h1 {
+      font-size: 1.65rem;
+      font-weight: 800;
+      letter-spacing: 0.3px;
+      text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+      margin-bottom: 6px;
+    }
+
+    .header .subtitle {
+      font-size: 0.95rem;
+      color: #FFE8B3;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .name-badge {
+      display: inline-block;
+      background: rgba(245, 158, 11, 0.2);
+      border: 1px solid #FFD54F;
+      color: #FFF3CD;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 700;
+    }
+
+    .form-body {
+      padding: 22px 20px;
+    }
+
+    .form-intro {
+      background: var(--gold-light);
+      border-left: 4px solid var(--saffron);
+      padding: 10px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      color: #5D3106;
+      margin-bottom: 20px;
+      line-height: 1.5;
+    }
+
+    .form-group {
+      margin-bottom: 16px;
+      position: relative;
+    }
+
+    label {
+      display: block;
+      font-weight: 700;
+      font-size: 0.95rem;
+      color: var(--maroon-dark);
+      margin-bottom: 6px;
+    }
+
+    label .req {
+      color: #D32F2F;
+    }
+
+    input[type="text"],
+    input[type="tel"],
+    input[type="date"],
+    input[type="time"],
+    select,
+    textarea {
+      width: 100%;
+      padding: 11px 12px;
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      font-size: 0.98rem;
+      background: #FFFFFF;
+      color: var(--text);
+      transition: border-color 0.2s, box-shadow 0.2s;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: none;
+      border-color: var(--saffron);
+      box-shadow: 0 0 0 3px rgba(230, 81, 0, 0.15);
+    }
+
+    .row-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    @media (max-width: 480px) {
+      .row-2 {
+        grid-template-columns: 1fr;
+      }
+      .header h1 {
+        font-size: 1.4rem;
+      }
+    }
+
+    .checkbox-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-top: 6px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      cursor: pointer;
+    }
+
+    .checkbox-row input {
+      width: 16px;
+      height: 16px;
+      accent-color: var(--maroon);
+      cursor: pointer;
+    }
+
+    .helper-hint {
+      font-size: 0.8rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    /* Autocomplete dropdown for Place of Birth */
+    .suggestions-list {
+      position: absolute;
+      top: 100%;
+      left: 0;
+      right: 0;
+      background: #FFFFFF;
+      border: 1.5px solid var(--gold);
+      border-top: none;
+      border-radius: 0 0 10px 10px;
+      max-height: 210px;
+      overflow-y: auto;
+      z-index: 1000;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+      display: none;
+    }
+
+    .suggestion-item {
+      padding: 10px 12px;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border-bottom: 1px solid #F5E6CC;
+      color: var(--text);
+    }
+
+    .suggestion-item:last-child {
+      border-bottom: none;
+    }
+
+    .suggestion-item:hover,
+    .suggestion-item.active {
+      background: var(--gold-light);
+      color: var(--maroon-dark);
+      font-weight: 600;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 82px;
+    }
+
+    .error-box {
+      display: none;
+      background: #FFEBEE;
+      border: 1px solid #EF5350;
+      color: #B71C1C;
+      padding: 10px 12px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .btn-whatsapp {
+      width: 100%;
+      background: linear-gradient(135deg, var(--whatsapp) 0%, var(--whatsapp-dark) 100%);
+      color: #FFF;
+      border: none;
+      padding: 14px 18px;
+      font-size: 1.08rem;
+      font-weight: 800;
+      border-radius: 12px;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      box-shadow: 0 6px 16px rgba(29, 168, 81, 0.35);
+      transition: transform 0.15s, box-shadow 0.15s;
+    }
+
+    .btn-whatsapp:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 8px 20px rgba(29, 168, 81, 0.45);
+    }
+
+    .btn-whatsapp:active {
+      transform: translateY(1px);
+    }
+
+    .confirmation-box {
+      display: none;
+      margin-top: 18px;
+      background: #E8F5E9;
+      border: 1.5px solid #66BB6A;
+      border-radius: 12px;
+      padding: 16px;
+      text-align: center;
+    }
+
+    .confirmation-box h3 {
+      color: #1B5E20;
+      font-size: 1.05rem;
+      margin-bottom: 6px;
+    }
+
+    .confirmation-box p {
+      color: #2E7D32;
+      font-size: 0.9rem;
+      margin-bottom: 12px;
+      line-height: 1.4;
+    }
+
+    .confirm-actions {
+      display: flex;
+      gap: 10px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .btn-secondary {
+      background: #FFFFFF;
+      color: var(--maroon);
+      border: 1.5px solid var(--maroon);
+      padding: 9px 14px;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      cursor: pointer;
+      text-decoration: none;
+    }
+
+    .footer {
+      background: #3B0909;
+      color: #FDE6B8;
+      text-align: center;
+      padding: 18px 16px;
+      border-top: 3px solid var(--gold);
+      font-size: 0.88rem;
+      line-height: 1.6;
+    }
+
+    .footer .astro-name {
+      color: #FFD54F;
+      font-weight: 800;
+      font-size: 1rem;
+      margin-bottom: 4px;
+    }
+
+    .footer a {
+      color: #FFD54F;
+      text-decoration: none;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <img
+        src="https://i.ibb.co/p6Q2JPmv/1797698586474.png"
+        alt="श्री कम्प्यूटर्स एंड होरोस्कोप लोगो"
+        class="header-logo"
+      />
+      <h1>श्री कम्प्यूटर्स एंड होरोस्कोप</h1>
+      <div class="subtitle">
+        ज्योतिष परामर्श एवं कुंडली केंद्र, बीकानेर<br />
+        समय: शाम 6:00 बजे से 9:00 बजे तक
+      </div>
+      <div class="name-badge">
+        भानू प्रकाश पुरोहित (पुत्र श्री भगवान दत्त पुरोहित)
+      </div>
+    </div>
+
+    <!-- Form Body -->
+    <div class="form-body">
+      <div class="form-intro">
+        🙏 अपना ज्योतिष परामर्श (अपॉइंटमेंट) बुक करने के लिए नीचे विवरण भरें और <strong>"WhatsApp पर बुकिंग भेजें"</strong> बटन दबाएं।
+      </div>
+
+      <div id="errorBox" class="error-box"></div>
+
+      <form id="bookingForm" novalidate>
+        <div class="form-group">
+          <label for="clientName">क्लाइंट का नाम <span class="req">*</span></label>
+          <input type="text" id="clientName" placeholder="अपना पूरा नाम लिखें" required />
+        </div>
+
+        <div class="form-group">
+          <label for="mobile">मोबाइल नंबर <span class="req">*</span></label>
+          <input type="tel" id="mobile" placeholder="10 अंकों का मोबाइल नंबर" maxlength="10" inputmode="numeric" required />
+        </div>
+
+        <div class="row-2">
+          <div class="form-group">
+            <label for="dob">जन्म तिथि <span class="req">*</span></label>
+            <input type="date" id="dob" required />
+          </div>
+
+          <div class="form-group">
+            <label for="tob">जन्म समय</label>
+            <input type="time" id="tob" />
+            <label class="checkbox-row">
+              <input type="checkbox" id="unknownTime" />
+              जन्म समय पता नहीं है
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group" id="pobGroup">
+          <label for="pob">जन्म स्थान / शहर <span class="req">*</span></label>
+          <input
+            type="text"
+            id="pob"
+            placeholder="शहर का नाम लिखें या लिस्ट से चुनें..."
+            autocomplete="off"
+            required
+          />
+          <div id="pobSuggestions" class="suggestions-list"></div>
+          <div class="helper-hint">लिखना शुरू करें (जैसे: बीकानेर, जयपुर, दिल्ली) और लिस्ट में से चुनें, या अपना स्थान खुद लिखें।</div>
+        </div>
+
+        <div class="row-2">
+          <div class="form-group">
+            <label for="service">परामर्श का प्रकार</label>
+            <select id="service">
+              <option value="जन्म कुंडली विश्लेषण">जन्म कुंडली विश्लेषण</option>
+              <option value="विवाह मिलान (गुण दोष)">विवाह मिलान (गुण दोष)</option>
+              <option value="नामकरण मुहूर्त">नामकरण मुहूर्त</option>
+              <option value="व्यापार/करियर उपाय">व्यापार/करियर उपाय</option>
+              <option value="गृह प्रवेश/वास्तु मुहूर्त">गृह प्रवेश/वास्तु मुहूर्त</option>
+              <option value="अन्य प्रश्न">अन्य प्रश्न</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="slot">पसंदीदा समय स्लॉट</label>
+            <select id="slot">
+              <option value="6:00 PM - 6:30 PM">शाम 6:00 - 6:30 बजे</option>
+              <option value="6:30 PM - 7:00 PM">शाम 6:30 - 7:00 बजे</option>
+              <option value="7:00 PM - 7:30 PM">शाम 7:00 - 7:30 बजे</option>
+              <option value="7:30 PM - 8:00 PM">शाम 7:30 - 8:00 बजे</option>
+              <option value="8:00 PM - 8:30 PM">शाम 8:00 - 8:30 बजे</option>
+              <option value="8:30 PM - 9:00 PM">शाम 8:30 - 9:00 बजे</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="question">कोई विशेष प्रश्न या समस्या (वैकल्पिक)</label>
+          <textarea id="question" placeholder="यदि कोई विशेष प्रश्न हो तो यहाँ लिखें..."></textarea>
+        </div>
+
+        <button type="submit" class="btn-whatsapp">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.46 0 .09 5.37.09 11.97c0 2.11.55 4.17 1.6 5.98L0 24l6.22-1.63a11.94 11.94 0 0 0 5.84 1.49h.01c6.6 0 11.97-5.37 11.97-11.97 0-3.2-1.25-6.21-3.52-8.41zM12.07 21.84h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.69.97.99-3.6-.24-.37a9.84 9.84 0 0 1-1.51-5.28c0-5.45 4.43-9.88 9.88-9.88 2.64 0 5.12 1.03 6.98 2.89a9.82 9.82 0 0 1 2.9 6.99c0 5.45-4.43 9.87-9.91 9.87zm5.42-7.39c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.64-2.06-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51-.17-.01-.37-.01-.57-.01-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.72.23 1.37.2 1.88.12.57-.09 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35z"/>
+          </svg>
+          WhatsApp पर बुकिंग भेजें
+        </button>
+      </form>
+
+      <!-- Confirmation Box -->
+      <div id="confirmationBox" class="confirmation-box">
+        <h3>✅ आपका बुकिंग मैसेज तैयार है!</h3>
+        <p>अगर WhatsApp अपने आप नहीं खुला है, तो नीचे दिए गए बटन पर क्लिक करें या मैसेज कॉपी करके भेजें।</p>
+        <div class="confirm-actions">
+          <a id="reopenWhatsapp" class="btn-secondary" target="_blank" rel="noopener">दोबारा WhatsApp खोलें</a>
+          <button type="button" id="copyMessageBtn" class="btn-secondary">मैसेज कॉपी करें</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <div class="footer">
+      <div class="astro-name">भानू प्रकाश पुरोहित (पुत्र श्री भगवान दत्त पुरोहित)</div>
+      <div>हुसंगसर हाउस, माताजी मंदिर के पीछे, पुरानी गिनानी, बीकानेर (राजस्थान)</div>
+      <div>मोबाइल: <a href="tel:+919460923200">9460923200</a></div>
+    </div>
+  </div>
+
+  <script>
+    const PHONE_NUMBER = '919460923200';
+    const form = document.getElementById('bookingForm');
+    const mobileInput = document.getElementById('mobile');
+    const tobInput = document.getElementById('tob');
+    const unknownTimeCheckbox = document.getElementById('unknownTime');
+    const pobInput = document.getElementById('pob');
+    const pobSuggestions = document.getElementById('pobSuggestions');
+    const errorBox = document.getElementById('errorBox');
+    const confirmationBox = document.getElementById('confirmationBox');
+    const reopenWhatsapp = document.getElementById('reopenWhatsapp');
+    const copyMessageBtn = document.getElementById('copyMessageBtn');
+
+    let lastGeneratedMessage = '';
+
+    // Comprehensive list of Rajasthan & major Indian cities (Hindi + English search friendly)
+    const CITIES = [
+      'बीकानेर, राजस्थान (Bikaner)',
+      'नोखा, बीकानेर, राजस्थान (Nokha)',
+      'श्री डूंगरगढ़, बीकानेर, राजस्थान (Sri Dungargarh)',
+      'लूणकरणसर, बीकानेर, राजस्थान (Lunkaransar)',
+      'कोलायत, बीकानेर, राजस्थान (Kolayat)',
+      'खाजूवाला, बीकानेर, राजस्थान (Khajuwala)',
+      'देशनोक, बीकानेर, राजस्थान (Deshnok)',
+      'जयपुर, राजस्थान (Jaipur)',
+      'जोधपुर, राजस्थान (Jodhpur)',
+      'उदयपुर, राजस्थान (Udaipur)',
+      'कोटा, राजस्थान (Kota)',
+      'अजमेर, राजस्थान (Ajmer)',
+      'नागौर, राजस्थान (Nagaur)',
+      'चूरू, राजस्थान (Churu)',
+      'सीकर, राजस्थान (Sikar)',
+      'झुंझुनूं, राजस्थान (Jhunjhunu)',
+      'श्री गंगानगर, राजस्थान (Sri Ganganagar)',
+      'हनुमानगढ़, राजस्थान (Hanumangarh)',
+      'जैसलमेर, राजस्थान (Jaisalmer)',
+      'बाड़मेर, राजस्थान (Barmer)',
+      'पाली, राजस्थान (Pali)',
+      'जालोर, राजस्थान (Jalore)',
+      'सिरोही, राजस्थान (Sirohi)',
+      'अलवर, राजस्थान (Alwar)',
+      'भरतपुर, राजस्थान (Bharatpur)',
+      'भीलवाड़ा, राजस्थान (Bhilwara)',
+      'चित्तौड़गढ़, राजस्थान (Chittorgarh)',
+      'राजसमंद, राजस्थान (Rajsamand)',
+      'बांसवाड़ा, राजस्थान (Banswara)',
+      'डूंगरपुर, राजस्थान (Dungarpur)',
+      'बूंदी, राजस्थान (Bundi)',
+      'बारां, राजस्थान (Baran)',
+      'झालावाड़, राजस्थान (Jhalawar)',
+      'टोंक, राजस्थान (Tonk)',
+      'सवाई माधोपुर, राजस्थान (Sawai Madhopur)',
+      'करौली, राजस्थान (Karauli)',
+      'धौलपुर, राजस्थान (Dholpur)',
+      'दौसा, राजस्थान (Dausa)',
+      'प्रतापगढ़, राजस्थान (Pratapgarh)',
+      'ब्यावर, राजस्थान (Beawar)',
+      'किशनगढ़, राजस्थान (Kishangarh)',
+      'पुष्कर, राजस्थान (Pushkar)',
+      'मेड़ता सिटी, नागौर, राजस्थान (Merta City)',
+      'डीडवाना, राजस्थान (Didwana)',
+      'सुजानगढ़, चूरू, राजस्थान (Sujangarh)',
+      'रतनगढ़, चूरू, राजस्थान (Ratangarh)',
+      'सरदारशहर, चूरू, राजस्थान (Sardarshahar)',
+      'फतेहपुर, सीकर, राजस्थान (Fatehpur)',
+      'फलौदी, राजस्थान (Phalodi)',
+      'सूरतगढ़, राजस्थान (Suratgarh)',
+      'अनूपगढ़, राजस्थान (Anupgarh)',
+      'बालोतरा, राजस्थान (Balotra)',
+      'नई दिल्ली (New Delhi)',
+      'मुंबई, महाराष्ट्र (Mumbai)',
+      'कोलकाता, पश्चिम बंगाल (Kolkata)',
+      'बेंगलुरु, कर्नाटक (Bengaluru)',
+      'चेन्नई, तमिलनाडु (Chennai)',
+      'हैदराबाद, तेलंगाना (Hyderabad)',
+      'अहमदाबाद, गुजरात (Ahmedabad)',
+      'सूरत, गुजरात (Surat)',
+      'पुणे, महाराष्ट्र (Pune)',
+      'इंदौर, मध्य प्रदेश (Indore)',
+      'भोपाल, मध्य प्रदेश (Bhopal)',
+      'उज्जैन, मध्य प्रदेश (Ujjain)',
+      'लखनऊ, उत्तर प्रदेश (Lucknow)',
+      'कानपुर, उत्तर प्रदेश (Kanpur)',
+      'वाराणसी, उत्तर प्रदेश (Varanasi)',
+      'प्रयागराज, उत्तर प्रदेश (Prayagraj)',
+      'आगरा, उत्तर प्रदेश (Agra)',
+      'मथुरा, उत्तर प्रदेश (Mathura)',
+      'हरिद्वार, उत्तराखंड (Haridwar)',
+      'ऋषिकेश, उत्तराखंड (Rishikesh)',
+      'देहरादून, उत्तराखंड (Dehradun)',
+      'चंडीगढ़ (Chandigarh)',
+      'अमृतसर, पंजाब (Amritsar)',
+      'लुधियाना, पंजाब (Ludhiana)',
+      'गुरुग्राम, हरियाणा (Gurugram)',
+      'नोएडा, उत्तर प्रदेश (Noida)',
+      'गाजियाबाद, उत्तर प्रदेश (Ghaziabad)',
+      'फरीदाबाद, हरियाणा (Faridabad)',
+      'वडोदरा, गुजरात (Vadodara)',
+      'राजकोट, गुजरात (Rajkot)',
+      'नागपुर, महाराष्ट्र (Nagpur)',
+      'नासिक, महाराष्ट्र (Nashik)',
+      'पटना, बिहार (Patna)',
+      'रांची, झारखंड (Ranchi)',
+      'रायपुर, छत्तीसगढ़ (Raipur)',
+      'गुवाहाटी, असम (Guwahati)',
+      'भुवनेश्वर, ओडिशा (Bhubaneswar)'
+    ];
+
+    function renderSuggestions(query) {
+      const q = query.trim().toLowerCase();
+      const filtered = q
+        ? CITIES.filter(city => city.toLowerCase().includes(q))
+        : CITIES.slice(0, 15);
+
+      pobSuggestions.innerHTML = '';
+      if (filtered.length === 0) {
+        pobSuggestions.style.display = 'none';
+        return;
+      }
+
+      filtered.slice(0, 20).forEach(city => {
+        const div = document.createElement('div');
+        div.className = 'suggestion-item';
+        div.textContent = city;
+        div.addEventListener('mousedown', function (e) {
+          e.preventDefault();
+          pobInput.value = city;
+          pobSuggestions.style.display = 'none';
+        });
+        div.addEventListener('touchstart', function (e) {
+          e.preventDefault();
+          pobInput.value = city;
+          pobSuggestions.style.display = 'none';
+        });
+        pobSuggestions.appendChild(div);
+      });
+
+      pobSuggestions.style.display = 'block';
+    }
+
+    pobInput.addEventListener('focus', function () {
+      renderSuggestions(this.value);
+    });
+
+    pobInput.addEventListener('input', function () {
+      renderSuggestions(this.value);
+    });
+
+    document.addEventListener('click', function (e) {
+      if (!document.getElementById('pobGroup').contains(e.target)) {
+        pobSuggestions.style.display = 'none';
+      }
+    });
+
+    // Allow only digits in mobile field
+    mobileInput.addEventListener('input', function () {
+      this.value = this.value.replace(/\D/g, '').slice(0, 10);
+    });
+
+    // Toggle birth time input when 'unknown' is checked
+    unknownTimeCheckbox.addEventListener('change', function () {
+      tobInput.disabled = this.checked;
+      if (this.checked) {
+        tobInput.value = '';
+      }
+    });
+
+    function showError(msg) {
+      errorBox.textContent = msg;
+      errorBox.style.display = 'block';
+      errorBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function formatDateToIndian(isoDate) {
+      if (!isoDate) return '';
+      const parts = isoDate.split('-');
+      if (parts.length !== 3) return isoDate;
+      return `${parts[2]}-${parts[1]}-${parts[0]}`;
+    }
+
+    function formatTime12Hr(timeStr) {
+      if (!timeStr) return 'पता नहीं';
+      const [hStr, mStr] = timeStr.split(':');
+      let h = parseInt(hStr, 10);
+      const ampm = h >= 12 ? 'PM' : 'AM';
+      h = h % 12 || 12;
+      return `${h}:${mStr} ${ampm}`;
+    }
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      errorBox.style.display = 'none';
+
+      const name = document.getElementById('clientName').value.trim();
+      const mobile = mobileInput.value.trim();
+      const dob = document.getElementById('dob').value;
+      const pob = pobInput.value.trim();
+      const service = document.getElementById('service').value;
+      const slot = document.getElementById('slot').value;
+      const question = document.getElementById('question').value.trim();
+      const timeText = unknownTimeCheckbox.checked ? 'पता नहीं' : formatTime12Hr(tobInput.value);
+
+      if (!name) {
+        showError('कृपया क्लाइंट का नाम लिखें।');
+        return;
+      }
+      if (mobile.length !== 10) {
+        showError('कृपया 10 अंकों का सही मोबाइल नंबर लिखें।');
+        return;
+      }
+      if (!dob) {
+        showError('कृपया जन्म तिथि चुनें।');
+        return;
+      }
+      if (!pob) {
+        showError('कृपया जन्म स्थान / शहर का नाम लिखें।');
+        return;
+      }
+
+      const lines = [
+        'नमस्ते जी 🙏',
+        '*श्री कम्प्यूटर्स एंड होरोस्कोप*',
+        '(भानू प्रकाश पुरोहित जी)',
+        '— नई परामर्श बुकिंग विवरण —',
+        '',
+        `👤 *नाम:* ${name}`,
+        `📱 *मोबाइल:* ${mobile}`,
+        `📅 *जन्म तिथि:* ${formatDateToIndian(dob)}`,
+        `⏰ *जन्म समय:* ${timeText}`,
+        `📍 *जन्म स्थान:* ${pob}`,
+        `🔮 *परामर्श का प्रकार:* ${service}`,
+        `🕕 *पसंदीदा समय स्लॉट:* ${slot}`
+      ];
+
+      if (question) {
+        lines.push(`📝 *विशेष प्रश्न:* ${question}`);
+      }
+
+      lastGeneratedMessage = lines.join('\n');
+      const encodedMsg = encodeURIComponent(lastGeneratedMessage);
+      const waUrl = `https://wa.me/${PHONE_NUMBER}?text=${encodedMsg}`;
+
+      reopenWhatsapp.href = waUrl;
+      confirmationBox.style.display = 'block';
+      window.open(waUrl, '_blank');
+    });
+
+    copyMessageBtn.addEventListener('click', function () {
+      if (!lastGeneratedMessage) return;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(lastGeneratedMessage).then(() => {
+          copyMessageBtn.textContent = 'कॉपी हो गया ✅';
+          setTimeout(() => { copyMessageBtn.textContent = 'मैसेज कॉपी करें'; }, 2500);
+        });
+      } else {
+        const temp = document.createElement('textarea');
+        temp.value = lastGeneratedMessage;
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        copyMessageBtn.textContent = 'कॉपी हो गया ✅';
+        setTimeout(() => { copyMessageBtn.textContent = 'मैसेज कॉपी करें'; }, 2500);
+      }
+    });
+  </script>
+</body>
+</html>
